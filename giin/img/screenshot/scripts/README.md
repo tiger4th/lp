@@ -11,10 +11,10 @@ screenshot/
 │   └── tablet/             # iPad用の元スクショ画像（768x1024）
 ├── scripts/
 │   ├── generate_all.sh                  # 一括生成シェルスクリプト
-│   ├── generate_screenshots.swift       # スマホ用（iOS 1242x2688 / Android 1080x1920）生成
+│   ├── generate_screenshots.swift       # スマホ用（iOS 1206x2622 / Android 1080x1920）生成
 │   ├── generate_tablet_screenshots.swift# タブレット用（2048x2732）生成
 │   └── generate_creative_assets.swift   # ヘッダ・検索結果・Google Playバナー生成
-├── ios_1242x2688/          # [出力] App Store 6.5インチ用
+├── ios_1206x2622/          # [出力] App Store 6.1/6.3インチ用
 ├── android_1080x1920/      # [出力] Google Play スマホ用
 ├── tablet_2048x2732/       # [出力] App Store 13インチiPad / Google Play タブレット用
 └── creative_assets/        # [出力] プロダクトページヘッダ・検索結果・フィーチャーグラフィック

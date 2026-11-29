@@ -14,6 +14,12 @@ for file in ["LINESeedJP_A_TTF_Rg.ttf", "LINESeedJP_A_TTF_Bd.ttf", "LINESeedJP_A
     CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
 }
 
+guard NSFont(name: "LINESeedJPApp_TTF-ExtraBold", size: 40) != nil,
+      NSFont(name: "LINESeedJPApp_TTF-Bold", size: 40) != nil else {
+    fputs("Error: Failed to load LINE Seed JP fonts from \(fontDir)\n", stderr)
+    exit(1)
+}
+
 struct SlideSpec {
     let id: String
     let mainImage: String
@@ -402,13 +408,13 @@ func renderSlide(
 }
 
 let fm = FileManager.default
-let iosDir = "\(baseDir)/ios_1242x2688"
+let iosDir = "\(baseDir)/ios_1206x2622"
 let androidDir = "\(baseDir)/android_1080x1920"
 try? fm.createDirectory(atPath: iosDir, withIntermediateDirectories: true)
 try? fm.createDirectory(atPath: androidDir, withIntermediateDirectories: true)
 
 for spec in slides {
-    renderSlide(spec: spec, canvasWidth: 1242, canvasHeight: 2688, outPath: "\(iosDir)/\(spec.id).png")
+    renderSlide(spec: spec, canvasWidth: 1206, canvasHeight: 2622, outPath: "\(iosDir)/\(spec.id).png")
     renderSlide(spec: spec, canvasWidth: 1080, canvasHeight: 1920, outPath: "\(androidDir)/\(spec.id).png")
     print("Generated phone \(spec.id)")
 }
