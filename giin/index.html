@@ -4,14 +4,15 @@
 <head>
   <!-- Required meta tags -->
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="keywords" content="GIIN, ギイン, 議員, 国会, アプリ, 政治">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="GIIN, ギイン, 国会議事録, 国会, 議員, 政治, アプリ, AI要約, 政治学習, ファクトチェック, 予算委員会, 本会議">
   <meta name="author" content="tiger4th">
-  <title>GIIN（ギイン） - 国会議事録・AI要約・政治学習・議員</title>
-  <meta name="description" content="メディアの切り抜きではない、国会の「一次情報」をAIで要約。気になる議員やキーワードをフォローして政治を身近に。 GIIN（ギイン）" />
-  <meta property="og:title" content="GIIN（ギイン） - 国会議事録・AI要約・政治学習・議員">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>GIIN（ギイン）｜国会議事録をAI要約＆チャット形式で読める政治学習アプリ</title>
+  <meta name="description" content="国会議事録の一次情報をチャット形式でサクサク閲覧。Google GeminiによるAI要約、議員・キーワードフォロー＆新着通知、画像カードSNSシェア、ダークモード対応の完全無料・登録不要な政治学習アプリ GIIN（ギイン）。">
+  <meta property="og:title" content="GIIN（ギイン）｜国会議事録をAI要約＆チャット形式で読める政治学習アプリ">
   <meta property="og:site_name" content="tiger4th.com">
-  <meta property="og:description" content="メディアの切り抜きではない、国会の「一次情報」をAIで要約。気になる議員やキーワードをフォローして政治を身近に。 GIIN（ギイン）">
+  <meta property="og:description" content="国会議事録の一次情報をチャット形式でサクサク閲覧。Google GeminiによるAI要約、議員・キーワードフォロー＆新着通知、画像カードSNSシェア、ダークモード対応の完全無料・登録不要な政治学習アプリ GIIN（ギイン）。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tiger4th.com/lp/giin/">
   <meta property="og:locale" content="ja_JP">
@@ -21,11 +22,16 @@
   <meta property="og:image:alt" content="GIIN（ギイン） 国会議事録・AI要約・政治学習 国会議事録をチャット感覚で！ AI要約・議員フォロー・キーワード通知">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@giin_app">
+  <meta name="twitter:title" content="GIIN（ギイン）｜国会議事録をAI要約＆チャット形式で読める政治学習アプリ">
+  <meta name="twitter:description" content="国会議事録の一次情報をチャット形式でサクサク閲覧。AI要約、議員・キーワードフォロー＆新着通知、画像カードSNSシェア、ダークモード対応の完全無料・登録不要な政治学習アプリ。">
+  <meta name="twitter:image" content="https://tiger4th.com/lp/giin/img/download.png">
+  <meta name="twitter:image:alt" content="GIIN（ギイン） 国会議事録・AI要約・政治学習 国会議事録をチャット感覚で！ AI要約・議員フォロー・キーワード通知">
   <meta name="apple-itunes-app" content="app-id=6758155810">
   <meta name="theme-color" content="#8C52FF">
   <link rel="canonical" href="https://tiger4th.com/lp/giin/">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/icon.png">
+  <link rel="preload" as="image" href="img/intro-mobile.png" fetchpriority="high">
 
   <!-- SoftwareApplication 構造化データ -->
   <script type="application/ld+json">
@@ -34,7 +40,8 @@
       "@type": "SoftwareApplication",
       "name": "GIIN",
       "alternateName": "ギイン",
-      "description": "議員やワードをフォローして国会議事録の発言を読むことができるアプリ。メディアやSNSに切り取られた情報ではない、生の発言をチャットアプリのような感覚で閲覧可能。AIによる要約機能搭載。",
+      "softwareVersion": "1.6.0",
+      "description": "議員やキーワードをフォローして国会議事録の一次情報をチャット形式で手軽に読める政治学習アプリ。Google GeminiによるAI要約（自動保存・再要約・専門用語補足）、新着発言の自動通知、3タブブックマーク、出典付き画像カードでのSNSシェア、ディープリンク、表示テーマ設定（自動・ライト・ダーク）に対応。",
       "operatingSystem": "iOS, Android, Web",
       "applicationCategory": ["NewsApplication", "EducationalApplication"],
       "url": "https://tiger4th.com/lp/giin/",
@@ -66,15 +73,17 @@
         "https://play.google.com/store/apps/details?id=com.tiger4th.giin"
       ],
       "featureList": [
-        "議員フォロー機能",
-        "キーワードフォロー・新着通知機能",
-        "チャット形式の議事録表示",
-        "AI要約機能",
-        "ページ内キーワード検索・ハイライト表示",
-        "発言・会議・AI要約のブックマーク保存",
-        "画像カードでのSNSシェア機能",
-        "1947年からの全会議アーカイブ",
-        "ダークモード対応"
+        "議員フォロー・並び替え・ランダム発見機能",
+        "発言者アクションシート（Wikipedia・Google・Yahoo!ニュース検索・フォロー）",
+        "キーワードフォロー・新着発言の自動通知＆NEWバッジ",
+        "チャット形式の国会議事録表示＆吹き出し長押しメニュー",
+        "Google GeminiによるAI要約（自動保存・再要約・専門用語補足対応）",
+        "半角・全角対応のページ内キーワード検索・ハイライト表示",
+        "会議・発言・AI要約の3タブブックマーク＆該当発言への自動スクロール",
+        "出典付き画像カードでのSNSシェア＆ディープリンク（アプリ自動起動）",
+        "種別フィルタ・年月指定・おすすめチップ・検索履歴による会議検索",
+        "1947年（第1回国会）からの全会議アーカイブ",
+        "表示テーマ設定（自動・ライト・ダークモード対応）"
       ],
       "inLanguage": "ja"
     }
@@ -91,7 +100,7 @@
           "name": "GIINとは何ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "GIIN（ギイン）は、議員やキーワードをフォローして、国会での議論をチャット形式で手軽に読める国会議事録・政治学習アプリです。AIによる要約機能も搭載しています。"
+            "text": "GIIN（ギイン）は、議員やキーワードをフォローして、国会での議論をチャット形式で手軽に読める国会議事録・政治学習アプリです。Google GeminiによるAI要約、新着通知、ブックマーク、画像カードSNSシェア、ダークモードなどに対応しています。"
           }
         },
         {
@@ -99,7 +108,7 @@
           "name": "GIINは無料で使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい、GIIN（ギイン）は完全無料で会員登録も不要でご利用いただけます。"
+            "text": "はい、GIIN（ギイン）は完全無料で会員登録も不要でご利用いただけます。AI要約機能は1日3回まで無料で使え、上限に達した場合も動画広告を視聴することで回数をリセットしてご利用いただけます。"
           }
         },
         {
@@ -107,7 +116,7 @@
           "name": "どのデバイスで使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "iOSアプリ、Androidアプリ、Webブラウザ（スマートフォン/PC）でご利用いただけます。※AI要約機能はiOSアプリ、Androidアプリでご利用いただけます。"
+            "text": "iOSアプリ、Androidアプリ、Webブラウザ（スマートフォン/PC）でご利用いただけます。※AI要約機能および新着発言の通知機能はiOSアプリ、Androidアプリでご利用いただけます。"
           }
         },
         {
@@ -115,7 +124,7 @@
           "name": "過去の議事録はどこまで見られますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "1947年5月の第1回国会から、最新の国会まで全ての会議を収録しています。最新の会議は、閲覧できるようになるまで1週間程度かかります。"
+            "text": "1947年5月の第1回国会から最新の本会議・委員会まで全ての会議を収録しています。最新の会議は、閲覧できるようになるまで1週間程度かかります。"
           }
         },
         {
@@ -123,7 +132,7 @@
           "name": "データはどこから取得していますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "国立国会図書館が提供する『国会会議録検索システム 検索用API』を使用しています。公式の議事録データを活用しているため、正確で信頼性の高い情報を提供しています。"
+            "text": "国立国会図書館が提供する「国会会議録検索システム 検索用API」を使用しています。公式の議事録データを活用しているため、正確で信頼性の高い情報を提供しています。"
           }
         },
         {
@@ -131,7 +140,7 @@
           "name": "AI要約はどのように生成されますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "最新の生成AIモデル（Google Gemini）を活用し、会議の内容を自動的に要約しています。発言の特徴や議論の流れ、決定事項などをわかりやすくまとめています。※AI要約機能はiOSアプリ、Androidアプリでご利用いただけます。"
+            "text": "最新の生成AIモデル（Google Gemini）を活用し、会議・議員・キーワードそれぞれに合わせて、政治的に中立な立場から3分程度で読める分量へ自動要約しています。専門用語の補足説明や対象期間の明示、自動保存・再要約にも対応しています。※iOSアプリ、Androidアプリでご利用いただけます。"
           }
         },
         {
@@ -139,7 +148,7 @@
           "name": "議員以外の発言も見られますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい、国会に招かれた参考人や証人の発言も閲覧できます。専門家や関係者の意見も含めて、議論の全体像を把握できます。"
+            "text": "はい、国会に招かれた参考人や証人、政府参考人などの発言も閲覧・フォローできます。発言者名をタップするだけで、WikipediaやGoogle・Yahoo!ニュースでの検索もすぐに行えます。"
           }
         },
         {
@@ -147,7 +156,7 @@
           "name": "気になる発言を保存したりSNSでシェアできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい、心に残る発言や会議、AI要約をブックマークしていつでも振り返ることができます。また、発言やAI要約を見やすい画像カードとして生成し、X（旧Twitter）などのSNSへ簡単にシェアできます。"
+            "text": "はい、吹き出しの長押しメニューからコピー・ブックマーク・共有ができます。「会議」「発言」「AI要約」の3つのタブでブックマークを管理でき、発言ブックマークからは該当発言の位置へ自動でスクロールします。また、発言やAI要約を出典付き画像カードと直リンクURLでX（旧Twitter）などのSNSへ簡単にシェアできます。"
           }
         },
         {
@@ -155,7 +164,23 @@
           "name": "新しい発言の通知を受け取ることはできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい、フォローした議員や登録した注目キーワードに関する新着発言があった際、プッシュ通知でお知らせする機能に対応しています（※iOSアプリ、Androidアプリでご利用いただけます）。"
+            "text": "はい、フォローした議員やキーワードごとに通知をONにしておくと、バックグラウンドで新着発言を自動チェックして通知でお知らせし、フォロー一覧にNEWバッジを表示します。※iOSアプリ、Androidアプリでご利用いただけます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ダークモードには対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい、対応しています。設定画面の表示テーマから「自動（端末設定に連動）」「ライト」「ダーク」の3モードをいつでも切り替えられます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SNSなどで共有されたリンクからアプリを直接開けますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい、Web共有リンクからのアプリ自動起動（Universal Links / App Links）に対応しています。共有されたURLをスマートフォンでタップすると、GIINアプリがインストールされていれば自動でアプリが起動し、該当の会議や発言を直接開きます。"
           }
         }
       ]
@@ -173,6 +198,28 @@
       "sameAs": [
         "https://x.com/giin_app",
         "https://x.com/tiger4th"
+      ]
+    }
+  </script>
+
+  <!-- BreadcrumbList 構造化データ -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "tiger4th.com",
+          "item": "https://tiger4th.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "GIIN（ギイン）",
+          "item": "https://tiger4th.com/lp/giin/"
+        }
       ]
     }
   </script>
@@ -199,21 +246,18 @@
 
     gtag('config', 'G-H9Q6GVJRWH');
   </script>
-  <script type="text/javascript"
-    src="https://platform-api.sharethis.com/js/sharethis.js#property=65992480081c7f001970f80d&product=inline-share-buttons&source=platform"
-    async="async"></script>
 </head>
 
 <body>
   <!-- Header Section Start -->
   <header id="home" class="hero-area-2">
     <div class="overlay"></div>
-    <nav class="navbar navbar-expand-md fixed-top scrolling-navbar">
+    <nav class="navbar navbar-expand-md fixed-top scrolling-navbar" aria-label="メインナビゲーション">
       <div class="container">
         <a href="https://tiger4th.com/lp/giin/" class="navbar-brand"><img src="img/logo.png" alt="GIIN" width="51" height="40"></a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse"
-          aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-          <i class="lni-menu"></i>
+          aria-controls="navbarCollapse" aria-expanded="false" aria-label="メニューを開く">
+          <i class="lni-menu" aria-hidden="true"></i>
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
           <ul class="navbar-nav mr-auto w-100 justify-content-end">
@@ -228,6 +272,9 @@
             </li>
             <li class="nav-item">
               <a class="nav-link page-scroll" href="#popular-politicians">ピックアップ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link page-scroll" href="#faq">よくある質問</a>
             </li>
             <li class="nav-item">
               <a class="nav-link page-scroll" href="#contact">お問い合わせ</a>
@@ -246,16 +293,16 @@
             </h1>
             <div class="header-button">
               <a href="https://apps.apple.com/jp/app/id6758155810" target="_blank" rel="noopener" class="btn-app"><i
-                  class="fa-brands fa-apple"></i>
+                  class="fa-brands fa-apple" aria-hidden="true"></i>
                 <div><span class="btn-app-text">App Store</span><br><span class="btn-app-text-small">からダウンロード</span>
                 </div>
               </a>
               <a href="https://play.google.com/store/apps/details?id=com.tiger4th.giin" target="_blank" rel="noopener"
-                class="btn-app"><i class="fa-brands fa-google-play"></i>
+                class="btn-app"><i class="fa-brands fa-google-play" aria-hidden="true"></i>
                 <div><span class="btn-app-text">Google Play</span><br><span class="btn-app-text-small">で手に入れよう</span>
                 </div>
               </a>
-              <a href="https://tiger4th.com/giin/" target="_blank" rel="noopener" class="btn-app"><i class="fa-solid fa-globe"></i>
+              <a href="https://tiger4th.com/giin/" target="_blank" rel="noopener" class="btn-app"><i class="fa-solid fa-globe" aria-hidden="true"></i>
                 <div><span class="btn-app-text">Web App</span><br><span class="btn-app-text-small">をブラウザで開く</span></div>
               </a>
             </div>
@@ -271,6 +318,7 @@
   </header>
   <!-- Header Section End -->
 
+  <main id="main-content">
   <!-- Awesome Screens Section Start -->
   <section id="screenshots" class="screens-shot section">
     <div class="container">
@@ -280,56 +328,56 @@
           <div class="item">
             <div class="screenshot-thumb">
               <a href="img/screenshot/android_1080x1920/01_chat.png" class="lightbox" data-lightbox-gallery="screenshots">
-                <img class="img-fluid" src="img/screenshot/android_1080x1920/01_chat.png" alt="国会議事録をチャット感覚でサクサク むずかしい国会審議も、吹き出し表示で読みやすく" width="1080" height="1920" loading="lazy" decoding="async">
+                <img class="img-fluid" src="img/screenshot/android_1080x1920/01_chat.png" alt="国会議事録をチャット感覚でサクサク むずかしい国会審議も、吹き出し表示で読みやすく" width="1080" height="1920" loading="lazy" decoding="async" fetchpriority="low">
               </a>
             </div>
           </div>
           <div class="item">
             <div class="screenshot-thumb">
               <a href="img/screenshot/android_1080x1920/02_ai_summary.png" class="lightbox" data-lightbox-gallery="screenshots">
-                <img class="img-fluid" src="img/screenshot/android_1080x1920/02_ai_summary.png" alt="長時間の国会審議もAIがわかりやすく要約 会議の概要・主な論点・答弁の要旨を瞬時に整理" width="1080" height="1920" loading="lazy" decoding="async">
+                <img class="img-fluid" src="img/screenshot/android_1080x1920/02_ai_summary.png" alt="長時間の国会審議もAIがわかりやすく要約 会議の概要・主な論点・答弁の要旨を瞬時に整理" width="1080" height="1920" loading="lazy" decoding="async" fetchpriority="low">
               </a>
             </div>
           </div>
           <div class="item">
             <div class="screenshot-thumb">
               <a href="img/screenshot/android_1080x1920/03_follow_speaker.png" class="lightbox" data-lightbox-gallery="screenshots">
-                <img class="img-fluid" src="img/screenshot/android_1080x1920/03_follow_speaker.png" alt="気になる議員をフォロー 最新の発言をチェック 右下のランダム表示で新しい議員との出会いも" width="1080" height="1920" loading="lazy" decoding="async">
+                <img class="img-fluid" src="img/screenshot/android_1080x1920/03_follow_speaker.png" alt="気になる議員をフォロー 最新の発言をチェック 右下のランダム表示で新しい議員との出会いも" width="1080" height="1920" loading="lazy" decoding="async" fetchpriority="low">
               </a>
             </div>
           </div>
           <div class="item">
             <div class="screenshot-thumb">
               <a href="img/screenshot/android_1080x1920/04_follow_word.png" class="lightbox" data-lightbox-gallery="screenshots">
-                <img class="img-fluid" src="img/screenshot/android_1080x1920/04_follow_word.png" alt="注目キーワードを登録 新着発言を通知でお知らせ 子育て・物価・NISA・AIなど関心のあるテーマを追跡" width="1080" height="1920" loading="lazy" decoding="async">
+                <img class="img-fluid" src="img/screenshot/android_1080x1920/04_follow_word.png" alt="注目キーワードを登録 新着発言を通知でお知らせ 子育て・物価・NISA・AIなど関心のあるテーマを追跡" width="1080" height="1920" loading="lazy" decoding="async" fetchpriority="low">
               </a>
             </div>
           </div>
           <div class="item">
             <div class="screenshot-thumb">
               <a href="img/screenshot/android_1080x1920/05_search_highlight.png" class="lightbox" data-lightbox-gallery="screenshots">
-                <img class="img-fluid" src="img/screenshot/android_1080x1920/05_search_highlight.png" alt="キーワード検索で知りたい発言にすぐ飛べる 該当箇所がハイライトされて議論の流れがわかる" width="1080" height="1920" loading="lazy" decoding="async">
+                <img class="img-fluid" src="img/screenshot/android_1080x1920/05_search_highlight.png" alt="キーワード検索で知りたい発言にすぐ飛べる 該当箇所がハイライトされて議論の流れがわかる" width="1080" height="1920" loading="lazy" decoding="async" fetchpriority="low">
               </a>
             </div>
           </div>
           <div class="item">
             <div class="screenshot-thumb">
               <a href="img/screenshot/android_1080x1920/06_bookmark_share.png" class="lightbox" data-lightbox-gallery="screenshots">
-                <img class="img-fluid" src="img/screenshot/android_1080x1920/06_bookmark_share.png" alt="心に残る発言を保存＆画像カードでSNSシェア 発言・会議・AI要約を保存していつでも振り返り" width="1080" height="1920" loading="lazy" decoding="async">
+                <img class="img-fluid" src="img/screenshot/android_1080x1920/06_bookmark_share.png" alt="心に残る発言を保存＆画像カードでSNSシェア 発言・会議・AI要約を保存していつでも振り返り" width="1080" height="1920" loading="lazy" decoding="async" fetchpriority="low">
               </a>
             </div>
           </div>
           <div class="item">
             <div class="screenshot-thumb">
               <a href="img/screenshot/android_1080x1920/07_meeting_history.png" class="lightbox" data-lightbox-gallery="screenshots">
-                <img class="img-fluid" src="img/screenshot/android_1080x1920/07_meeting_history.png" alt="1947年の第1回国会から最新の本会議・委員会まで 日付やキーワードから見たい会議をすぐに検索" width="1080" height="1920" loading="lazy" decoding="async">
+                <img class="img-fluid" src="img/screenshot/android_1080x1920/07_meeting_history.png" alt="1947年の第1回国会から最新の本会議・委員会まで 日付やキーワードから見たい会議をすぐに検索" width="1080" height="1920" loading="lazy" decoding="async" fetchpriority="low">
               </a>
             </div>
           </div>
           <div class="item">
             <div class="screenshot-thumb">
               <a href="img/screenshot/android_1080x1920/08_dark_mode.png" class="lightbox" data-lightbox-gallery="screenshots">
-                <img class="img-fluid" src="img/screenshot/android_1080x1920/08_dark_mode.png" alt="目に優しいダークモードで夜でも快適にじっくり読める テーマ設定からいつでも切り替え可能" width="1080" height="1920" loading="lazy" decoding="async">
+                <img class="img-fluid" src="img/screenshot/android_1080x1920/08_dark_mode.png" alt="目に優しいダークモードで夜でも快適にじっくり読める テーマ設定からいつでも切り替え可能" width="1080" height="1920" loading="lazy" decoding="async" fetchpriority="low">
               </a>
             </div>
           </div>
@@ -353,22 +401,22 @@
           <div class="download-wrapper wow fadeInRight" data-wow-delay="0.2s">
             <div>
               <div class="download-text">
-                <p>GIIN（ギイン）は、議員やワードをフォローして国会議事録の発言を読むことができるアプリです。</p>
-                <p>使い慣れたチャットアプリのような感覚で、メディアやSNSに切り取られた情報ではない、生の発言をいつでも気軽に見ることができます。</p>
-                <p>完全無料で会員登録も不要でご利用いただけます。</p>
+                <p>GIIN（ギイン）は、議員やキーワードをフォローして国会議事録の「一次情報」をチャット形式で手軽に読める政治学習アプリです。</p>
+                <p>Google GeminiによるAI要約や新着発言の自動通知、ブックマーク、出典付き画像カードでのSNSシェアなど、国会を身近に感じる機能を搭載しています。</p>
+                <p>完全無料で会員登録も不要。iOS・Android・Webですぐにご利用いただけます。</p>
               </div>
               <div class="download-app">
                 <a href="https://apps.apple.com/jp/app/id6758155810" target="_blank" rel="noopener" class="btn-app"><i
-                    class="fa-brands fa-apple"></i>
+                    class="fa-brands fa-apple" aria-hidden="true"></i>
                   <div><span class="btn-app-text">App Store</span><br><span class="btn-app-text-small">からダウンロード</span>
                   </div>
                 </a>
                 <a href="https://play.google.com/store/apps/details?id=com.tiger4th.giin" target="_blank" rel="noopener"
-                  class="btn-app"><i class="fa-brands fa-google-play"></i>
+                  class="btn-app"><i class="fa-brands fa-google-play" aria-hidden="true"></i>
                   <div><span class="btn-app-text">Google Play</span><br><span class="btn-app-text-small">で手に入れよう</span>
                   </div>
                 </a>
-                <a href="https://tiger4th.com/giin/" target="_blank" rel="noopener" class="btn-app"><i class="fa-solid fa-globe"></i>
+                <a href="https://tiger4th.com/giin/" target="_blank" rel="noopener" class="btn-app"><i class="fa-solid fa-globe" aria-hidden="true"></i>
                   <div><span class="btn-app-text">Web App</span><br><span class="btn-app-text-small">をブラウザで開く</span>
                   </div>
                 </a>
@@ -396,41 +444,51 @@
           <div class="about-content mt-4">
             <h3 class="h5 mb-3">【こんな方におすすめ】</h3>
             <ul class="list-unstyled">
-              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2"></i>テレビの報道だけでは物足りない、偏りが気になる方</li>
-              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2"></i>選挙の投票先を選ぶために、議員の普段の発言や考えを知りたい方
+              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2" aria-hidden="true"></i>テレビの報道だけでは物足りない、偏りが気になる方</li>
+              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2" aria-hidden="true"></i>選挙の投票先を選ぶために、議員の普段の発言や考えを知りたい方
               </li>
-              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2"></i>特定のテーマ（経済、憲法、子育て支援など）の議論を追いたい方
+              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2" aria-hidden="true"></i>特定のテーマ（経済、憲法、子育て支援など）の議論を追いたい方
               </li>
-              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2"></i>政治経済（政経）や現代社会を勉強中の学生、就活生の方</li>
-              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2"></i>ビジネスで法改正や政策の動向をいち早く知りたい方</li>
+              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2" aria-hidden="true"></i>政治経済（政経）や現代社会を勉強中の学生、就活生の方</li>
+              <li class="mb-2"><i class="lni-check-mark-circle text-primary mr-2" aria-hidden="true"></i>ビジネスで法改正や政策の動向をいち早く知りたい方</li>
             </ul>
 
             <h3 class="h5 mb-3 mt-4">【GIINの主な機能】</h3>
 
-            <h4 class="h6 mt-3">👤 1. 議員をフォローしてタイムラインで追う</h4>
+            <h4 class="h6 mt-3">👤 1. 議員フォロー＆ランダム発見・詳細アクション</h4>
             <p class="mb-2">
-              国会議員（衆議院・参議院）をフォローすると、その議員の発言を抽出して見ることができます。応援している推しの議員、注目している政治家の活動をチェックできます。ランダム表示で新しい議員との出会いも楽しめます。証人や参考人など、政治家以外の発言者もチェック可能です。
+              国会議員（衆議院・参議院）や参考人・証人をフォローして発言をタイムラインで確認でき、並び替えも自由。役職・肩書とAI解説付きの「ランダム表示」で新しい議員との出会いも楽しめます。さらに発言者名やアイコンをタップするだけで、その人物の発言一覧やフォロー、ページ内発言検索、Wikipedia・Google・Yahoo!ニュース検索へすぐアクセスできます。
             </p>
 
-            <h4 class="h6 mt-3">🏷️ 2. キーワード（ワード）フォロー＆新着通知機能</h4>
+            <h4 class="h6 mt-3">🏷️ 2. キーワードフォロー＆新着発言の自動通知・NEWバッジ</h4>
             <p class="mb-2">
-              「消費税」「子育て」「物価」「NISA」「AI」など、気になるキーワードを登録。その言葉が含まれる国会発言を自動で収集し、新着発言を通知でお知らせします。興味のあるトピックについて、国会で今どのような議論がなされているか、リアルな文脈で理解できます。
+              「消費税」「子育て」「物価」「NISA」「AI」など気になるキーワードを登録して国会での議論を追跡。フォロー中の議員やキーワードごとに通知をONにしておけば、新着発言を自動でチェックしてプッシュ通知でお知らせし、一覧にNEWバッジを表示します（※通知機能はiOS/Androidアプリ対応）。
             </p>
 
-            <h4 class="h6 mt-3">💬 3. チャットUIでサクサク読める議事録＆ページ内検索</h4>
+            <h4 class="h6 mt-3">💬 3. チャットUI・長押しメニュー＆ページ内検索・ダークモード</h4>
             <p class="mb-2">
-              堅苦しい国会議事録を、使い慣れたメッセージアプリのような吹き出しUIで表示。さらにページ内キーワード検索で知りたい発言にすぐ飛ぶことができ、該当箇所がハイライトされるため議論の流れがひと目でわかります。目に優しいダークモードにも対応しています。</p>
+              堅苦しい国会議事録をメッセージアプリのような吹き出しUIで表示。吹き出しを長押しすればコピー・ブックマーク・共有がワンタップで行えます。半角・全角の違いも吸収するページ内キーワード検索では、現在位置に近い箇所から該当発言をハイライトして素早く移動可能。表示テーマは「自動・ライト・ダーク」の3モードからいつでも切り替えられます。
+            </p>
 
-            <h4 class="h6 mt-3">✨ 4. AI要約で議論のポイントを瞬時に理解</h4>
+            <h4 class="h6 mt-3">✨ 4. Google GeminiによるAI要約＆自動保存・再要約</h4>
             <p class="mb-2">
-              最新の生成AIモデルを活用し、長時間の国会審議や答弁の内容を分かりやすく要約します。「会議の概要」「主な論点」「答弁の要旨」などをAIが自動で整理するので、忙しい方でも短時間で内容を把握できます。</p>
+              最新の生成AIモデル（Google Gemini）を活用し、長時間の国会審議や議員・キーワードごとの発言を、政治的に中立な立場から3分程度で読める分量に自動要約。専門用語の補足説明や対象発言の期間もわかりやすく整理します。要約結果は自動保存されていつでも再表示・再要約でき、全文コピーや画像カードでの共有にも対応しています（※AI要約機能はiOS/Androidアプリ対応）。
+            </p>
 
-            <h4 class="h6 mt-3">🔖 5. ブックマーク保存＆画像カードでSNSシェア</h4>
+            <h4 class="h6 mt-3">🔖 5. 会議・発言・AI要約の3タブブックマーク＆該当発言へ自動スクロール</h4>
             <p class="mb-2">
-              心に残る発言や会議、AI要約をブックマークしていつでも振り返ることができます。さらに発言や要約を見やすい画像カードとして生成し、SNSへ簡単にシェアできます。</p>
+              気になる「会議」「発言」「AI要約」を3つのタブで整理して保存。保存した「発言」ブックマークから会議を開くと、該当する発言の位置まで自動でスクロールするため、前後の文脈もすぐに振り返ることができます。
+            </p>
 
-            <h4 class="h6 mt-3">📚 6. 圧倒的なアーカイブ（会議一覧検索）</h4>
-            <p class="mb-2">1947年5月の第1回国会から、最新の本会議・委員会まで全ての会議を収録。日付やキーワードから見たい会議をすぐに検索して、歴史的な答弁や過去の重要な議論を振り返ることも可能です。</p>
+            <h4 class="h6 mt-3">🖼️ 6. 出典付き画像カードでSNSシェア＆アプリ自動起動</h4>
+            <p class="mb-2">
+              心に残る発言やAI要約を見やすい出典付き画像カードとして生成し、X（旧Twitter）などのSNSへハッシュタグや直リンクURL付きで簡単にシェアできます。共有されたリンクをスマートフォンで開くと、アプリがインストールされていれば自動でGIINアプリが起動し、該当の会議や発言を直接表示します。
+            </p>
+
+            <h4 class="h6 mt-3">📚 7. 1947年からの全会議アーカイブ＆多彩な会議検索</h4>
+            <p class="mb-2">
+              1947年5月の第1回国会から最新の会議まで網羅。会議一覧では「すべて」「本会議」「予算委員会」の種別フィルタチップで最新30件を素早く切り替えられるほか、年月指定や、主要委員会のおすすめチップ・検索履歴を使った会議名検索で、過去の歴史的な答弁から最新の委員会審議まで自在に探せます。
+            </p>
 
             <h3 class="h5 mb-3 mt-4">【なぜ今、一次情報なのか？】</h3>
             <p class="mb-3">
@@ -452,16 +510,16 @@
   <section id="download2">
     <div class="container wow fadeInLeft" data-wow-delay="0.2s">
       <a href="https://apps.apple.com/jp/app/id6758155810" target="_blank" rel="noopener" class="btn-app"><i
-          class="fa-brands fa-apple"></i>
+          class="fa-brands fa-apple" aria-hidden="true"></i>
         <div><span class="btn-app-text">App Store</span><br><span class="btn-app-text-small">からダウンロード</span>
         </div>
       </a>
       <a href="https://play.google.com/store/apps/details?id=com.tiger4th.giin" target="_blank" rel="noopener" class="btn-app"><i
-          class="fa-brands fa-google-play"></i>
+          class="fa-brands fa-google-play" aria-hidden="true"></i>
         <div><span class="btn-app-text">Google Play</span><br><span class="btn-app-text-small">で手に入れよう</span>
         </div>
       </a>
-      <a href="https://tiger4th.com/giin/" target="_blank" rel="noopener" class="btn-app"><i class="fa-solid fa-globe"></i>
+      <a href="https://tiger4th.com/giin/" target="_blank" rel="noopener" class="btn-app"><i class="fa-solid fa-globe" aria-hidden="true"></i>
         <div><span class="btn-app-text">Web App</span><br><span class="btn-app-text-small">をブラウザで開く</span>
         </div>
       </a>
@@ -501,9 +559,11 @@
               class="badge badge-light p-2 m-1 border text-dark">山本譲司</a>
             <a href="https://tiger4th.com/giin/#/chat?name=福島瑞穂&type=speaker&issueId" target="_blank" rel="noopener"
               class="badge badge-light p-2 m-1 border text-dark">福島瑞穂</a>
+            <br>
             <a href="https://tiger4th.com/giin/#/chat?name=百田尚樹&type=speaker&issueId" target="_blank" rel="noopener"
               class="badge badge-light p-2 m-1 border text-dark">百田尚樹</a>
-            <br>
+            <a href="https://tiger4th.com/giin/#/chat?name=渡辺創&type=speaker&issueId" target="_blank" rel="noopener"
+              class="badge badge-light p-2 m-1 border text-dark">渡辺創</a>
             <a href="https://tiger4th.com/giin/#/chat?name=小林鷹之&type=speaker&issueId" target="_blank" rel="noopener"
               class="badge badge-light p-2 m-1 border text-dark">小林鷹之</a>
             <a href="https://tiger4th.com/giin/#/chat?name=小泉進次郎&type=speaker&issueId" target="_blank" rel="noopener"
@@ -634,16 +694,16 @@
   <section id="download3">
     <div class="container wow fadeInRight" data-wow-delay="0.2s">
       <a href="https://apps.apple.com/jp/app/id6758155810" target="_blank" rel="noopener" class="btn-app"><i
-          class="fa-brands fa-apple"></i>
+          class="fa-brands fa-apple" aria-hidden="true"></i>
         <div><span class="btn-app-text">App Store</span><br><span class="btn-app-text-small">からダウンロード</span>
         </div>
       </a>
       <a href="https://play.google.com/store/apps/details?id=com.tiger4th.giin" target="_blank" rel="noopener" class="btn-app"><i
-          class="fa-brands fa-google-play"></i>
+          class="fa-brands fa-google-play" aria-hidden="true"></i>
         <div><span class="btn-app-text">Google Play</span><br><span class="btn-app-text-small">で手に入れよう</span>
         </div>
       </a>
-      <a href="https://tiger4th.com/giin/" target="_blank" rel="noopener" class="btn-app"><i class="fa-solid fa-globe"></i>
+      <a href="https://tiger4th.com/giin/" target="_blank" rel="noopener" class="btn-app"><i class="fa-solid fa-globe" aria-hidden="true"></i>
         <div><span class="btn-app-text">Web App</span><br><span class="btn-app-text-small">をブラウザで開く</span>
         </div>
       </a>
@@ -671,7 +731,7 @@
               </div>
               <div id="collapse1" class="collapse show" aria-labelledby="faq1" data-parent="#faqAccordion">
                 <div class="card-body">
-                  GIIN（ギイン）は、議員やキーワードをフォローして、国会での議論をチャット形式で手軽に読める国会議事録・政治学習アプリです。AIによる要約機能も搭載しています。
+                  GIIN（ギイン）は、議員やキーワードをフォローして、国会での議論をチャット形式で手軽に読める国会議事録・政治学習アプリです。Google GeminiによるAI要約、新着通知、ブックマーク、画像カードSNSシェア、ダークモードなどに対応しています。
                 </div>
               </div>
             </div>
@@ -686,23 +746,8 @@
               </div>
               <div id="collapse2" class="collapse" aria-labelledby="faq2" data-parent="#faqAccordion">
                 <div class="card-body">
-                  はい、GIIN（ギイン）は完全無料で会員登録も不要でご利用いただけます。
-                </div>
-              </div>
-            </div>
-            <div class="card mb-3">
-              <div class="card-header" id="faq4">
-                <h3 class="mb-0">
-                  <button class="btn btn-link text-left w-100 collapsed" type="button" data-toggle="collapse"
-                    data-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
-                    どのデバイスで使えますか？
-                  </button>
-                </h3>
-              </div>
-              <div id="collapse4" class="collapse" aria-labelledby="faq4" data-parent="#faqAccordion">
-                <div class="card-body">
-                  iOSアプリ、Androidアプリ、Webブラウザ（スマートフォン/PC）でご利用いただけます。<br>
-                  ※AI要約機能はiOSアプリ、Androidアプリでご利用いただけます。
+                  はい、GIIN（ギイン）は完全無料で会員登録も不要でご利用いただけます。<br>
+                  AI要約機能は1日3回まで無料で使え、上限に達した場合も動画広告を視聴することで回数をリセットしてご利用いただけます。
                 </div>
               </div>
             </div>
@@ -711,13 +756,29 @@
                 <h3 class="mb-0">
                   <button class="btn btn-link text-left w-100 collapsed" type="button" data-toggle="collapse"
                     data-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
-                    過去の議事録はどこまで見られますか？
+                    どのデバイスで使えますか？
                   </button>
                 </h3>
               </div>
               <div id="collapse3" class="collapse" aria-labelledby="faq3" data-parent="#faqAccordion">
                 <div class="card-body">
-                  1947年5月の第1回国会から、最新の国会まで全ての会議を収録しています。<br>
+                  iOSアプリ、Androidアプリ、Webブラウザ（スマートフォン/PC）でご利用いただけます。<br>
+                  ※AI要約機能および新着発言の通知機能はiOSアプリ、Androidアプリでご利用いただけます。
+                </div>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="card-header" id="faq4">
+                <h3 class="mb-0">
+                  <button class="btn btn-link text-left w-100 collapsed" type="button" data-toggle="collapse"
+                    data-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                    過去の議事録はどこまで見られますか？
+                  </button>
+                </h3>
+              </div>
+              <div id="collapse4" class="collapse" aria-labelledby="faq4" data-parent="#faqAccordion">
+                <div class="card-body">
+                  1947年5月の第1回国会から最新の本会議・委員会まで全ての会議を収録しています。<br>
                   最新の会議は、閲覧できるようになるまで1週間程度かかります。
                 </div>
               </div>
@@ -750,10 +811,10 @@
               </div>
               <div id="collapse6" class="collapse" aria-labelledby="faq6" data-parent="#faqAccordion">
                 <div class="card-body">
-                  最新の生成AIモデル（<a href='https://gemini.google/jp/about/?hl=ja' target='_blank' rel="noopener">Google
-                    Gemini</a>）を活用し、会議の内容を自動的に要約しています。<br>
-                  発言の特徴や議論の流れ、決定事項などをわかりやすくまとめています。<br>
-                  ※AI要約機能はiOSアプリ、Androidアプリでご利用いただけます。
+                  最新の生成AIモデル（<a href="https://gemini.google/jp/about/?hl=ja" target="_blank" rel="noopener">Google
+                    Gemini</a>）を活用し、会議・議員・キーワードそれぞれに合わせて、政治的に中立な立場から3分程度で読める分量へ自動要約しています。<br>
+                  専門用語の補足説明や対象期間の明示、自動保存・再要約にも対応しています。<br>
+                  ※iOSアプリ、Androidアプリでご利用いただけます。
                 </div>
               </div>
             </div>
@@ -768,8 +829,8 @@
               </div>
               <div id="collapse7" class="collapse" aria-labelledby="faq7" data-parent="#faqAccordion">
                 <div class="card-body">
-                  はい、国会に招かれた参考人や証人の発言も閲覧できます。<br>
-                  専門家や関係者の意見も含めて、議論の全体像を把握できます。
+                  はい、国会に招かれた参考人や証人、政府参考人などの発言も閲覧・フォローできます。<br>
+                  発言者名をタップするだけで、WikipediaやGoogle・Yahoo!ニュースでの検索もすぐに行えます。
                 </div>
               </div>
             </div>
@@ -784,8 +845,8 @@
               </div>
               <div id="collapse8" class="collapse" aria-labelledby="faq8" data-parent="#faqAccordion">
                 <div class="card-body">
-                  はい、心に残る発言や会議、AI要約をブックマークしていつでも振り返ることができます。<br>
-                  また、発言やAI要約を見やすい画像カードとして生成し、X（旧Twitter）などのSNSへ簡単にシェアできます。
+                  はい、吹き出しの長押しメニューからコピー・ブックマーク・共有ができます。「会議」「発言」「AI要約」の3つのタブでブックマークを管理でき、発言ブックマークからは該当発言の位置へ自動でスクロールします。<br>
+                  また、発言やAI要約を出典付き画像カードと直リンクURLでX（旧Twitter）などのSNSへ簡単にシェアできます。
                 </div>
               </div>
             </div>
@@ -800,8 +861,38 @@
               </div>
               <div id="collapse9" class="collapse" aria-labelledby="faq9" data-parent="#faqAccordion">
                 <div class="card-body">
-                  はい、フォローした議員や登録した注目キーワードに関する新着発言があった際、プッシュ通知でお知らせする機能に対応しています。<br>
+                  はい、フォローした議員やキーワードごとに通知をONにしておくと、バックグラウンドで新着発言を自動チェックして通知でお知らせし、フォロー一覧にNEWバッジを表示します。<br>
                   ※iOSアプリ、Androidアプリでご利用いただけます。
+                </div>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="card-header" id="faq10">
+                <h3 class="mb-0">
+                  <button class="btn btn-link text-left w-100 collapsed" type="button" data-toggle="collapse"
+                    data-target="#collapse10" aria-expanded="false" aria-controls="collapse10">
+                    ダークモードには対応していますか？
+                  </button>
+                </h3>
+              </div>
+              <div id="collapse10" class="collapse" aria-labelledby="faq10" data-parent="#faqAccordion">
+                <div class="card-body">
+                  はい、対応しています。設定画面の表示テーマから「自動（端末設定に連動）」「ライト」「ダーク」の3モードをいつでも切り替えられます。
+                </div>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="card-header" id="faq11">
+                <h3 class="mb-0">
+                  <button class="btn btn-link text-left w-100 collapsed" type="button" data-toggle="collapse"
+                    data-target="#collapse11" aria-expanded="false" aria-controls="collapse11">
+                    SNSなどで共有されたリンクからアプリを直接開けますか？
+                  </button>
+                </h3>
+              </div>
+              <div id="collapse11" class="collapse" aria-labelledby="faq11" data-parent="#faqAccordion">
+                <div class="card-body">
+                  はい、Web共有リンクからのアプリ自動起動（Universal Links / App Links）に対応しています。共有されたURLをスマートフォンでタップすると、GIINアプリがインストールされていれば自動でアプリが起動し、該当の会議や発言を直接開きます。
                 </div>
               </div>
             </div>
@@ -845,7 +936,7 @@
             </div>
             <div>
               <a href="https://tiger4th.com/about" target="_blank" rel="noopener" class="btn-contact">
-                <i class="fa-solid fa-envelope"></i>お問い合わせフォーム
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>お問い合わせフォーム
               </a>
             </div>
           </div>
@@ -856,6 +947,7 @@
   <!-- Contact Section End -->
 
   <div class="sharethis-inline-share-buttons"></div>
+  </main>
 
   <!-- Footer Section Start -->
   <footer>
@@ -867,14 +959,17 @@
           <div class="row">
             <div class="col-md-12">
               <div class="site-info float-left">
-                <p>&copy; 2024-<span id="current-year"></span> <a href="https://tiger4th.com/"
+                <p>&copy; 2024-<span id="current-year">2026</span> <a href="https://tiger4th.com/"
                     target="_blank" rel="noopener">tiger4th.com</a> | <a href="https://tiger4th.com/about"
-                    target="_blank" rel="noopener">運営者情報</a></p>
+                    target="_blank" rel="noopener">運営者情報</a> | <a href="https://tiger4th.com/privacy"
+                    target="_blank" rel="noopener">プライバシーポリシー</a></p>
               </div>
               <div class="float-right">
                 <ul class="footer-social">
-                  <a href="https://twitter.com/giin_app?ref_src=twsrc%5Etfw" class="twitter-follow-button"
-                    data-lang="ja" data-show-count="false">Follow @giin_app</a>
+                  <li>
+                    <a href="https://twitter.com/giin_app?ref_src=twsrc%5Etfw" class="twitter-follow-button"
+                      data-lang="ja" data-show-count="false">Follow @giin_app</a>
+                  </li>
                 </ul>
               </div>
             </div>
@@ -889,21 +984,22 @@
   <!-- Footer Section End -->
 
   <!-- Go To Top Link -->
-  <a href="#" class="back-to-top">
-    <i class="lni-chevron-up"></i>
+  <a href="#" class="back-to-top" aria-label="ページ上部へ戻る">
+    <i class="lni-chevron-up" aria-hidden="true"></i>
   </a>
 
   <!-- jQuery first, then Tether, then Bootstrap JS. -->
-  <script src="js/jquery-min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/owl.carousel.js"></script>
-  <script src="js/jquery.nav.js"></script>
-  <script src="js/scrolling-nav.js"></script>
-  <script src="js/jquery.easing.min.js"></script>
-  <script src="js/wow.js"></script>
-  <script src="js/nivo-lightbox.js"></script>
-  <script src="js/main.js"></script>
+  <script defer src="js/jquery-min.js"></script>
+  <script defer src="js/popper.min.js"></script>
+  <script defer src="js/bootstrap.min.js"></script>
+  <script defer src="js/owl.carousel.js"></script>
+  <script defer src="js/jquery.nav.js"></script>
+  <script defer src="js/scrolling-nav.js"></script>
+  <script defer src="js/jquery.easing.min.js"></script>
+  <script defer src="js/wow.js"></script>
+  <script defer src="js/nivo-lightbox.js"></script>
+  <script defer src="js/main.js"></script>
+  <script src="https://platform-api.sharethis.com/js/sharethis.js#property=65992480081c7f001970f80d&product=inline-share-buttons&source=platform" async></script>
 </body>
 
 </html>

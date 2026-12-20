@@ -2832,3 +2832,21 @@ footer .menu li a:hover {
 .nivo-lightbox-title-wrap {
   display: none;
 }
+
+/* ==========================================================================
+   Accessibility: Focus Visible Styles
+   ========================================================================== */
+:where(a, button):focus-visible {
+  outline: 2px solid #8C52FF;
+  outline-offset: 2px;
+}
+
+:where(.navbar, .hero-area-2, #download2, #download3, footer) :where(a, button):focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.btn-app:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
